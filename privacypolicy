@@ -1,0 +1,54 @@
+# Privacy Policy - TIMELEFT
+
+**Last updated: February 13, 2026**
+
+## Overview
+
+TIMELEFT is a minimalist life reflection app. Your privacy is important to us.
+
+## Data Collection
+
+**We do not collect any personal data.**
+
+- No accounts required
+- No analytics
+- No tracking
+- No advertising
+
+## Data Storage
+
+All data (date of birth, life expectancy preference) is stored **locally on your device only**. We never transmit, share, or access your data.
+
+## Notifications
+
+If you enable notifications, they are scheduled locally on your device. No data is sent to external servers.
+
+## Third Parties
+
+We do not share any information with third parties because we do not collect any information.
+
+## Contact
+
+If you have questions, contact: mertcancibuk@email.com
+
+## Changes
+
+We may update this policy occasionally. Any changes will be posted on this page.
+```
+
+---
+
+**GitHub'da:**
+
+1. Repo oluştur veya mevcut repoya git
+2. `privacy-policy.md` dosyası ekle
+3. GitHub Pages aç veya raw link kullan
+
+URL örneği:
+```
+https://github.com/mertcancibuk/timeleft/blob/main/privacy-policy.md
+```
+
+veya GitHub Pages ile:
+```
+https://mertcancibuk.github.io/timeleft/privacy-policy
